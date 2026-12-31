@@ -42,4 +42,4 @@ To go back, remove the app: `adb uninstall local.hdmi.launch`. The stock launche
 
 ## Licence
 
-[MIT](LICENSE). Much of the code was written by AI coding agents (Claude Code and Codex) under my direction. Not affiliated with Magcubic.
+[MIT](LICENSE). Not affiliated with Magcubic.
